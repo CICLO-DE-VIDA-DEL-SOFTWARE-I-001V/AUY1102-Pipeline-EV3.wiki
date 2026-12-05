@@ -72,9 +72,9 @@ El Dockerfile se diseñó en dos etapas (test y production) sobre node:22-alpine
 URL Job fallido:
 https://github.com/CICLO-DE-VIDA-DEL-SOFTWARE-I-001V/AUY1102-Pipeline-EV3/actions/runs/44968569387/job/137043043802
 
-<img width="1910" height="738" alt="image" src="https://github.com/user-attachments/assets/135ca3ef-553f-4f27-b48a-ed48bd10ba95" />
+<img width="1110" height="738" alt="image" src="https://github.com/user-attachments/assets/135ca3ef-553f-4f27-b48a-ed48bd10ba95" />
 
-<img width="1901" height="946" alt="image" src="https://github.com/user-attachments/assets/7a425eb7-e6dd-49ec-af6f-16ca7b5b70e2" />
+<img width="1101" height="946" alt="image" src="https://github.com/user-attachments/assets/7a425eb7-e6dd-49ec-af6f-16ca7b5b70e2" />
 
 *Figura 7. Ejecución exitosa de las pruebas unitarias de Jest dentro del contenedor Docker.*
 
